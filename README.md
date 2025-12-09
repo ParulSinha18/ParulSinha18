@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Parul 👋  
+**Data Analyst | SQL | Power BI | Python | Excel | Tableau**
 
-<!--
-**ParulSinha18/ParulSinha18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I analyze business data, create dashboards, automate reports, and build insights that help businesses grow.  
+My experience is mainly in E-Commerce and D2C analytics — KPI tracking, reporting automation, SQL analysis, and Power BI dashboards.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Skills & Tools  
+- **SQL** (CTEs, Joins, Window Functions)  
+- **Power BI** (DAX, Data Modeling, Power Query)  
+- **Python** (Pandas, NumPy)  
+- **Advanced Excel**  
+- **Tableau**  
+- **Data Cleaning | ETL | KPI Dashboards | Reporting Automation**
+
+---
+
+### 📊 Projects (Coming Soon)
+- E-commerce Sales Dashboard (Power BI)  
+- SQL Case Study – Retail Data  
+- Customer Churn Prediction (Python)  
+- A/B Testing Analysis  
+- HR Attrition Analysis  
+
+---
+
+### 📫 Connect With Me  
+🔗 LinkedIn: www.linkedin.com/in/parul-sinha-726540216  
+📧 Email: parul.sinha1822@gmail.com
